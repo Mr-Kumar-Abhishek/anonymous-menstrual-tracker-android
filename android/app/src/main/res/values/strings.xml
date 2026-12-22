@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cycle Vault</string>
+    <string name="non_medical_disclaimer">Informational estimates only. Not a medical device, diagnosis, or contraceptive method. Consult a healthcare professional for medical advice.</string>
+</resources>
