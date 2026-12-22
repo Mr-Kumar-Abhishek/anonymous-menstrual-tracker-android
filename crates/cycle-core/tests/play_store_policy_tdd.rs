@@ -153,4 +153,6 @@ fn req_play_10_privacy_policy_and_policy_tdd_docs() {
     assert!(tdd_doc.contains("REQ-PLAY-10"));
 
     assert!(root.join("docs/missing-repo-audit-report.md").exists());
+    assert!(root.join("docs/sdlc.md").exists());
+    assert!(root.join("docs/agile-sprints.md").exists());
 }
