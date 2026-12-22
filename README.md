@@ -29,6 +29,7 @@
 ## Developer Documentation
 See [`docs/README.md`](docs/README.md):
 - [CASE FILE: Stolen Repository Report](docs/missing-repo-audit-report.md)
+- [COCOMO II.2000 Effort & Replacement Valuation Report](docs/cocomo-2000-report.md) (**2.34 PM** / `$19.9k` for v0.1.0 `1.243 KSLOC`; **16.82 PM** / `$143.0k` projected v1.0)
 - [Google Play Console Policy & Health Apps TDD Guide](docs/google-play-policy-tdd.md)
 - [Privacy Policy & Data Safety Disclosure](docs/privacy-policy.md)
 - [Architecture Guide](docs/architecture.md)
