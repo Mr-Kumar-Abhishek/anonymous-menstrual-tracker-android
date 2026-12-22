@@ -1,0 +1,23 @@
+[package]
+name = "cycle-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+cycle-core = { path = "../crates/cycle-core" }
+chrono = { version = "0.4", default-features = false }
+
+[[bin]]
+name = "fuzz_decrypt_vault"
+path = "fuzz_targets/fuzz_decrypt_vault.rs"
+doc = false
+
+[[bin]]
+name = "fuzz_cycle_predict"
+path = "fuzz_targets/fuzz_cycle_predict.rs"
+doc = false
