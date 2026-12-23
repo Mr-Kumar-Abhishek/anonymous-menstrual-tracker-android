@@ -91,3 +91,36 @@ Because the original `anonymous-menstrual-tracker` project was **built without L
 | **Nominal Human-Only (`EAF = 1.00`)** | `v1.0` (`8.500 KSLOC`) | **26.40 PM** | 9.90 mo | `$131,986` | **`$224,377`** | `$316,768` | **`$269,252`** |
 | **Health-Grade Human-Only (`EAF = 1.43`)** | `v0.1.0` (`1.243 KSLOC`) | **5.25 PM** | 6.07 mo | `$26,249` | **`$44,623`** | `$62,997` | **`$53,547`** |
 | **Health-Grade Human-Only (`EAF = 1.43`)** | `v1.0` (`8.500 KSLOC`) | **37.71 PM** | 11.03 mo | `$188,552` | **`$320,538`** | `$452,525` | **`$384,646`** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **1** attributed AI session(s) and enriched via `gh` for `Mr-Kumar-Abhishek/anonymous-menstrual-tracker-android`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`Mr-Kumar-Abhishek/anonymous-menstrual-tracker-android`](https://github.com/Mr-Kumar-Abhishek/anonymous-menstrual-tracker-android) (Public, `46 KB` on GitHub) |
+| **Primary Language (`gh`)** | `Rust` |
+| **Attributed AI Sessions** | **1** |
+| **Deduplicated Brain Data** | **0.77 MB** (`787.0 KB`) |
+| **Raw Brain On-Disk Footprint** | 1.75 MB (`1,787.7 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **55,063** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.51 KB/SLOC` (`35.3 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `17.11x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$10,422** (`8,85,906 INR`, `0.93 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.90% share)** | **$3** (`271 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 406.2 KB | 0.40 MB | 51.6% |
+| Steps, Tasks & Messages | 377.2 KB | 0.37 MB | 47.9% |
+| Scratch Scripts (`scratch/`) | 0.0 KB | 0.00 MB | 0.0% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 3.5 KB | 0.00 MB | 0.4% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
