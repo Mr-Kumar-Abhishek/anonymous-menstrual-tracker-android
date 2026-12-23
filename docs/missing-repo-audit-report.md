@@ -39,3 +39,7 @@ GitHub's REST/GraphQL APIs do not expose **deleted repositories** or **account/o
 3. **Inspect Organization Audit Logs**: Check `https://github.com/organizations/cybernetics-decentral/settings/audit-log` and `cyberia-org/settings/audit-log` for `repo.transfer` or `repo.destroy`.
 4. **Rotate Credentials**: Immediately revoke any unfamiliar PATs/SSH keys/OAuth apps and verify 2FA hardware/TOTP protection.
 5. **File GitHub Support / DMCA Notice**: If an external transfer or stolen copy is discovered, submit commit hashes or local backups to [GitHub Support](https://support.github.com/).
+
+## 5. Upfront Compensation Valuation (Built Without LLMs)
+
+Because the original stolen repository was **built without LLMs** (100% manual human engineering), its COCOMO II.2000 upfront replacement valuation is **$37,483–$53,547** for the `v0.1.0` core scope (`3.67–5.25 PM` + 20% upfront overhead) and **$269,252–$384,646** for the full `v1.0` production scope (`26.40–37.71 PM` + 20% upfront overhead). See [`docs/cocomo-2000-report.md`](cocomo-2000-report.md) for the full derivation.

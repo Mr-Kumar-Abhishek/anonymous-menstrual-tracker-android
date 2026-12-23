@@ -74,3 +74,20 @@ $$PM = 2.94 \times (\text{KSLOC})^{E} \times EAF \qquad TDEV = 3.67 \times (PM)^
 | **Projected Full v1.0** | `8.500` | **16.82 PM** | **8.63 mo** | **1.95 FTE** | `$84,113` | `$142,991` | `$201,870` |
 
 > **Stolen Repository Replacement Summary**: Rebuilding the vanished `anonymous-menstrual-tracker` repository from scratch represents **2.34 Person-Months (`$11.7k–$28.1k`)** of engineering value already recovered in `v0.1.0`, and **16.82 Person-Months (`$84.1k–$201.9k`)** for the full `v1.0` production roadmap (calendar UI, biometric unlock, cycle charts, localization, and full UI test automation).
+
+---
+
+## 5. Upfront Cost of Compensation (Built Without LLMs — 100% Human Engineering)
+
+Because the original `anonymous-menstrual-tracker` project was **built without LLMs / AI code generation**, its true **upfront compensation baseline** reflects 100% manual human architecture, cryptography, mobile UI, documentation, and testing effort (no `TOOL`/`ACAP`/`LTEX` AI acceleration discounts).
+
+- **Nominal Human-Only Baseline (`EAF = 1.0000`)**: Pure manual engineering with standard COCOMO II.2000 nominal multipliers.
+- **Health-Grade High-Security Human-Only Baseline (`EAF = 1.4286`)**: Applies `RELY = 1.10` (sensitive health vault), `CPLX = 1.17` (AES-256-GCM + PBKDF2 + JNI + Play Policy TDD), and `DOCU = 1.11` (full SDLC/audit/privacy docs) without AI acceleration.
+- **Upfront Total (+20% Overhead)**: Includes upfront threat modeling, cryptographic design, Google Play Health Apps policy research, and QA setup.
+
+| Baseline (Without LLMs) | Scope | Effort ($PM$) | Schedule ($TDEV$) | Direct Labor (`$5k/PM`) | Direct Labor (`$8.5k/PM`) | Direct Labor (`$12k/PM`) | Upfront Total (+20% @ `$8.5k/PM`) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| **Nominal Human-Only (`EAF = 1.00`)** | `v0.1.0` (`1.243 KSLOC`) | **3.67 PM** | 5.44 mo | `$18,374` | **`$31,236`** | `$44,098` | **`$37,483`** |
+| **Nominal Human-Only (`EAF = 1.00`)** | `v1.0` (`8.500 KSLOC`) | **26.40 PM** | 9.90 mo | `$131,986` | **`$224,377`** | `$316,768` | **`$269,252`** |
+| **Health-Grade Human-Only (`EAF = 1.43`)** | `v0.1.0` (`1.243 KSLOC`) | **5.25 PM** | 6.07 mo | `$26,249` | **`$44,623`** | `$62,997` | **`$53,547`** |
+| **Health-Grade Human-Only (`EAF = 1.43`)** | `v1.0` (`8.500 KSLOC`) | **37.71 PM** | 11.03 mo | `$188,552` | **`$320,538`** | `$452,525` | **`$384,646`** |

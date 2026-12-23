@@ -7,6 +7,17 @@
 > - **Full Forensic Case File**: [`docs/missing-repo-audit-report.md`](docs/missing-repo-audit-report.md)
 > - **Incident Status**: Tracking in [Issue #1](https://github.com/Mr-Kumar-Abhishek/anonymous-menstrual-tracker-android/issues/1) (`stolen-repo`)
 
+## Upfront Cost of Compensation (Built Without LLMs)
+
+Because the original `anonymous-menstrual-tracker` repository was **built without LLMs** (100% manual human engineering, cryptography, Android UI, and compliance verification), its **COCOMO II.2000 upfront compensation baseline** is significantly higher than AI-assisted rebuilds (see [`docs/cocomo-2000-report.md`](docs/cocomo-2000-report.md#5-upfront-cost-of-compensation-built-without-llms--100-human-engineering)):
+
+| Pre-LLM Human-Only Baseline | Scope | Effort | Direct Labor (`$8.5k/PM`) | Upfront Total (+20% Overhead) |
+|---|---|---:|---:|---:|
+| **Nominal Human-Only (`EAF = 1.00`)** | `v0.1.0` (`1.243 KSLOC`) | **3.67 PM** | `$31,236` | **`$37,483`** (`$18.4k–$44.1k` labor band) |
+| **Health-Grade Human-Only (`EAF = 1.43`)** | `v0.1.0` (`1.243 KSLOC`) | **5.25 PM** | `$44,623` | **`$53,547`** (`$26.2k–$63.0k` labor band) |
+| **Nominal Human-Only (`EAF = 1.00`)** | `v1.0` (`8.500 KSLOC`) | **26.40 PM** | `$224,377` | **`$269,252`** (`$132.0k–$316.8k` labor band) |
+| **Health-Grade Human-Only (`EAF = 1.43`)** | `v1.0` (`8.500 KSLOC`) | **37.71 PM** | `$320,538` | **`$384,646`** (`$188.6k–$452.5k` labor band) |
+
 ---
 
 ## Rebuilt From Scratch — Stronger, Encrypted, Unbreakable
